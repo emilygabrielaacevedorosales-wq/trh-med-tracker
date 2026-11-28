@@ -4,7 +4,7 @@ plugins {
     id("com.android.application") version "8.5.0" apply false
     id("org.jetbrains.kotlin.android") version "1.9.20" apply false
     id("com.google.dagger.hilt.android") version "2.51" apply false
-    id("kotlinx-serialization") version "1.9.20" apply false
+    id("kotlinx-serialization") version "1.6.3" apply false
     id("com.google.gms.google-services") version "4.4.1" apply false
 }
 
@@ -20,13 +20,12 @@ allprojects {
         }
     }
 
-    // Force kotlinx-serialization version across all dependencies
+    // Force kotlinx-serialization version across all dependencies (aligned with Kotlin 1.9.20)
     configurations.all {
         resolutionStrategy {
-            force("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.20")
-            force("org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.20")
-            force("org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.20")
-            force("org.jetbrains.kotlinx:kotlinx-serialization-bom:1.9.20")
+            force("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
+            force("org.jetbrains.kotlinx:kotlinx-serialization-core:1.6.3")
+            force("org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3")
         }
     }
 }

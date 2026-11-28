@@ -16,7 +16,7 @@ pluginManagement {
                 useModule("com.google.dagger:hilt-android-gradle-plugin:2.51")
             }
             if (requested.id.id == "kotlinx-serialization") {
-                useModule("org.jetbrains.kotlin:kotlin-serialization:1.9.20")
+                useModule("org.jetbrains.kotlin:kotlin-serialization:1.6.3")
             }
         }
     }

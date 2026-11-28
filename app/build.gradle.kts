@@ -2,7 +2,7 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("com.google.dagger.hilt.android") version "2.51"
-    id("kotlinx-serialization") version "1.9.20"
+    id("kotlinx-serialization") version "1.6.3"
     id("kotlin-kapt")
 }
 
@@ -107,7 +107,7 @@ dependencies {
     implementation(composeBom)
 
     // Force kotlinx-serialization version (retrofit converter brings 1.6.3)
-    val serializationVersion = "1.9.20"
+    val serializationVersion = "1.6.3"
     implementation(platform("org.jetbrains.kotlinx:kotlinx-serialization-bom:$serializationVersion"))
 
     implementation("androidx.compose.ui:ui")
@@ -157,8 +157,8 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
-    // Kotlinx Serialization (aligned with plugin 1.9.20)
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.20")
+    // Kotlinx Serialization (aligned with plugin 1.6.3 for Kotlin 1.9.20)
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
 
     // Coroutines & Flow
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
