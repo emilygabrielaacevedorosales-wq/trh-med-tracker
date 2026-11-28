@@ -2,7 +2,7 @@ package com.trh.medtracker.data.local.entity
 
 import kotlinx.serialization.Serializable
 
-// @Serializable
+@Serializable
 enum class MedicationType(val displayName: String, val iconName: String) {
     ESTRADIOL("Estradiol", "ic_estrogen"),
     PROGESTERONE("Progesterona", "ic_progesterone"),
@@ -12,7 +12,7 @@ enum class MedicationType(val displayName: String, val iconName: String) {
     OTHER("Otro", "ic_medication")
 }
 
-// @Serializable
+@Serializable
 enum class Route(val displayName: String, val iconName: String) {
     ORAL("Oral", "ic_route_oral"),
     SUBLINGUAL("Sublingual", "ic_route_sublingual"),
@@ -26,7 +26,7 @@ enum class Route(val displayName: String, val iconName: String) {
     RECTAL("Rectal", "ic_route_rectal")
 }
 
-// @Serializable
+@Serializable
 enum class FrequencyUnit(val displayName: String, val shortName: String) {
     DAILY("Diario", "día"),
     WEEKLY("Semanal", "sem"),
@@ -36,16 +36,16 @@ enum class FrequencyUnit(val displayName: String, val shortName: String) {
     CUSTOM("Personalizado", "custom")
 }
 
-// @Serializable
-enum class DoseStatus(val displayName: String, val colorRes: Int, val icon: androidx.compose.ui.graphics.vector.ImageVector) {
-    PENDING("Pendiente", 0xFFFF9800, androidx.compose.material.icons.filled.Schedule),      // Amber
-    TAKEN("Tomada", 0xFF4CAF50, androidx.compose.material.icons.filled.CheckCircle),           // Green
-    MISSED("No tomada", 0xFFF44336, androidx.compose.material.icons.filled.Close),       // Red
-    SKIPPED("Omitida", 0xFF9E9E9E, androidx.compose.material.icons.filled.Remove),        // Grey
-    PARTIAL("Parcial", 0xFF2196F3, androidx.compose.material.icons.filled.Remove)         // Blue
+@Serializable
+enum class DoseStatus(val displayName: String, val colorRes: Int, val iconName: String) {
+    PENDING("Pendiente", 0xFFFF9800, "ic_schedule"),      // Amber
+    TAKEN("Tomada", 0xFF4CAF50, "ic_check_circle"),           // Green
+    MISSED("No tomada", 0xFFF44336, "ic_close"),       // Red
+    SKIPPED("Omitida", 0xFF9E9E9E, "ic_remove"),        // Grey
+    PARTIAL("Parcial", 0xFF2196F3, "ic_remove")         // Blue
 }
 
-// @Serializable
+@Serializable
 enum class InjectionSite(val displayName: String, val bodyRegion: String, val rotationOrder: Int) {
     GLUTEUS_LEFT("Glúteo izquierdo", "gluteus", 0),
     GLUTEUS_RIGHT("Glúteo derecho", "gluteus", 1),
@@ -57,7 +57,7 @@ enum class InjectionSite(val displayName: String, val bodyRegion: String, val ro
     ARM_RIGHT("Brazo derecho", "arm", 7)
 }
 
-// @Serializable
+@Serializable
 enum class LabUnit(val symbol: String) {
     PG_ML("pg/mL"),
     NG_ML("ng/mL"),
@@ -78,14 +78,14 @@ enum class LabUnit(val symbol: String) {
     PG("pg")
 }
 
-// @Serializable
+@Serializable
 enum class AlertSeverity(val displayName: String, val priority: Int) {
     INFO("Información", 0),
     WARNING("Advertencia", 1),
     CRITICAL("Crítico", 2)
 }
 
-// @Serializable
+@Serializable
 enum class SyncStatus(val displayName: String) {
     SYNCED("Sincronizado"),
     PENDING("Pendiente"),
@@ -93,14 +93,14 @@ enum class SyncStatus(val displayName: String) {
     ERROR("Error")
 }
 
-// @Serializable
+@Serializable
 enum class AppTheme(val displayName: String) {
     SYSTEM("Sistema"),
     LIGHT("Claro"),
     DARK("Oscuro")
 }
 
-// @Serializable
+@Serializable
 enum class NotificationTiming(val displayName: String, val minutesBefore: Int) {
     AT_TIME("En la hora exacta", 0),
     MIN_15("15 min antes", 15),

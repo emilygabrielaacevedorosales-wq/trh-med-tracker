@@ -53,6 +53,7 @@ import androidx.lifecycle.viewModelScope
 import com.trh.medracker.domain.model.UiState
 import com.trh.medtracker.data.local.entity.DoseEvent
 import com.trh.medtracker.data.local.entity.DoseStatus
+import com.trh.medtracker.presentation.common.getDoseStatusIcon
 import com.trh.medtracker.data.local.entity.InjectionSite
 import com.trh.medtracker.data.local.entity.Medication
 import com.trh.medtracker.presentation.common.AppTheme
@@ -207,7 +208,7 @@ fun DoseLogScreen(
                                 selected = selected,
                                 onClick = { status = s },
                                 label = { Text(s.displayName) },
-                                leadingIcon = { Icon(s.icon, contentDescription = null) },
+                                leadingIcon = { Icon(getDoseStatusIcon(s), contentDescription = null) },
                                 colors = androidx.compose.material3.FilterChipDefaults.colors(
                                     selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
                                     unselectedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh

@@ -153,8 +153,9 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
-    // Kotlinx Serialization
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
+    // Kotlinx Serialization (aligned with plugin 1.9.20)
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.20")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-protobuf:1.9.20")
 
     // Coroutines & Flow
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")

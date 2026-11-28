@@ -38,6 +38,8 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Schedule
+import com.trh.medtracker.data.local.entity.DoseStatus
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -370,4 +372,13 @@ fun SkeletonLoader(modifier: Modifier = Modifier) {
             Box(modifier = Modifier.fillMaxSize())
         }
     }
+}
+
+// Helper to map DoseStatus iconName to ImageVector
+fun getDoseStatusIcon(status: DoseStatus): ImageVector = when (status.iconName) {
+    "ic_schedule" -> Icons.Filled.Schedule
+    "ic_check_circle" -> Icons.Filled.CheckCircle
+    "ic_close" -> Icons.Filled.Close
+    "ic_remove" -> Icons.Filled.Remove
+    else -> Icons.Filled.Schedule
 }
