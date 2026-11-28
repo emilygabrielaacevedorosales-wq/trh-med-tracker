@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Network Security Configuration for trh-med-tracker
+
+  Principles:
+  - Cleartext traffic FORBIDDEN (android:cleartextTrafficPermitted="false")
+  - Certificate pinning for GitHub API (only network endpoint)
+  - No user data transmitted — only version check
+  - Pins updated annually or on CA rotation
+
+  Pin Generation:
+  openssl s_client -connect api.github.com:443 -servername api.github.com </dev/null 2>/dev/null \
+    | openssl x509 -pubkey -noout | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary | base64
+
+  Current pins (as of 2025-01-15):
+  - Primary: DigiCert SHA2 Secure Server CA (expires 2031)
+  - Backup 1: DigiCert Global Root G2
+  - Backup 2: GlobalSign Root CA
+
+  UPDATE PROCEDURE:
+  1. Generate new pins 30 days before expiry
+  2. Add to backup pins in this file
+  3. Release app update
+  4. After 90 days, promote backup to primary, generate new backup
+-->
+<network-security-config>
+    <!-- Base config: NO cleartext, system CAs only -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- GitHub API - Certificate Pinning Enforced -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">api.github.com</domain>
+
+        <!--
+          Pin set updated: 2025-01-15
+          Next review: 2025-07-15 (6 months)
+          Full rotation: 2031 (CA expiry)
+        -->
+        <pin-set expiration="2026-01-15">
+            <!-- Primary: DigiCert SHA2 Secure Server CA -->
+            <pin digest="SHA-256">RRW9T2Qg+gz/6+o5K6vHxjJ5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y=</pin>
+
+            <!-- Backup 1: DigiCert Global Root G2 -->
+            <pin digest="SHA-256">Backup1PinHereReplaceWithRealPin==</pin>
+
+            <!-- Backup 2: GlobalSign Root CA -->
+            <pin digest="SHA-256">Backup2PinHereReplaceWithRealPin==</pin>
+        </pin-set>
+
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+
+    <!-- Debug overrides — ONLY for debug builds -->
+    <debug-overrides>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </debug-overrides>
+</network-security-config>

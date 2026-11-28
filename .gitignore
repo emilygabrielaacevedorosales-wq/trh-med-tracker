@@ -1,0 +1,98 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/build/outputs/
+*/build/generated/
+!*/build/generated/source/ksp/
+
+# Local configuration
+local.properties
+gradle.properties.local
+*.keystore
+*.jks
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+*.idea/
+out/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Test outputs
+*.ec
+coverage/
+*.hprof
+
+# Logs
+*.log
+
+# Cache
+*.cache/
+
+# Dependency verification
+gradle/dependency-verification-metadata.xml
+
+# Signing configs
+signing.properties
+
+# Generated files
+generated/
+!generated/source/ksp/
+
+# KSP
+build/generated/ksp/
+
+# Compose compiler
+compose-compiler-report/
+
+# Detekt
+detekt-baseline.xml
+
+# Coverage
+kover/
+
+# Android Profiler
+*.hprof
+*.trace
+
+# Firebase
+google-services.json
+
+# Play Console
+play-console-credentials.json
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Local development
+.env
+.env.local
+*.local.properties
+
+# Mac
+*.app
+
+# Windows
+*.exe
+*.dll
+*.obj
+*.pdb

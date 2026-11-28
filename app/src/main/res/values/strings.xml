@@ -1,0 +1,266 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">TRH Med Tracker</string>
+    <string name="app_name_discrete">Health Tracker</string>
+
+    <!-- General -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="add">Añadir</string>
+    <string name="search">Buscar</string>
+    <string name="settings">Configuración</string>
+    <string name="close">Cerrar</string>
+    <string name="done">Listo</string>
+    <string name="retry">Reintentar</string>
+    <string name="loading">Cargando…</string>
+    <string name="error">Error</string>
+    <string name="success">Éxito</string>
+    <string name="no_data">No hay datos</string>
+    <string name="pull_to_refresh">Desliza para actualizar</string>
+
+    <!-- Time -->
+    <string name="just_now">Ahora mismo</string>
+    <string name="minutes_ago">Hace %d min</string>
+    <string name="in_minutes">En %d min</string>
+    <string name="hours_ago">Hace %d h</string>
+    <string name="in_hours">En %d h</string>
+    <string name="days_ago">Hace %d días</string>
+    <string name="in_days">En %d días</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_medications">Medicamentos</string>
+    <string name="nav_labs">Análisis</string>
+    <string name="nav_adherence">Adherencia</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Inicio</string>
+    <string name="upcoming_doses">Próximas dosis</string>
+    <string name="no_upcoming_doses">No hay dosis programadas</string>
+    <string name="today_progress">Progreso de hoy</string>
+    <string name="taken_doses">%1$d de %2$d tomadas</string>
+    <string name="adherence_weekly">Adherencia semanal: %d%%</string>
+    <string name="adherence_monthly">Adherencia mensual: %d%%</string>
+    <string name="low_stock_alert">Stock bajo</string>
+    <string name="critical_alerts">Alertas críticas</string>
+
+    <!-- Medications -->
+    <string name="medications_title">Mis medicamentos</string>
+    <string name="add_medication">Añadir medicamento</string>
+    <string name="medication_name">Nombre</string>
+    <string name="medication_generic_name">Nombre genérico</string>
+    <string name="medication_brand_name">Marca comercial</string>
+    <string name="medication_type">Tipo</string>
+    <string name="medication_strength">Concentración</string>
+    <string name="medication_route">Vía de administración</string>
+    <string name="medication_dose">Dosis</string>
+    <string name="medication_frequency">Frecuencia</string>
+    <string name="medication_time">Hora</string>
+    <string name="medication_with_food">Con comida</string>
+    <string name="medication_instructions">Instrucciones</string>
+    <string name="medication_start_date">Fecha de inicio</string>
+    <string name="medication_end_date">Fecha de fin (opcional)</string>
+    <string name="medication_prn">Según necesidad (PRN)</string>
+    <string name="medication_stock">Stock actual</string>
+    <string name="medication_low_stock_threshold">Avisar si stock ≤</string>
+    <string name="medication_refill_reminder">Recordar recarga (días)</string>
+    <string name="medication_injection_sites">Sitios de inyección permitidos</string>
+    <string name="medication_site_rotation">Rotar sitios</string>
+    <string name="medication_active">Activo</string>
+
+    <string name="medication_type_estradiol">Estradiol</string>
+    <string name="medication_type_progesterone">Progesterona</string>
+    <string name="medication_type_testosterone">Testosterona</string>
+    <string name="medication_type_anti_androgen">Antiandrógeno</string>
+    <string name="medication_type_gnrh_analog">Análogo GnRH</string>
+    <string name="medication_type_other">Otro</string>
+
+    <string name="route_oral">Oral</string>
+    <string name="route_sublingual">Sublingual</string>
+    <string name="route_transdermal_patch">Parche transdérmico</string>
+    <string name="route_transdermal_gel">Gel transdérmico</string>
+    <string name="route_injection_im">Inyección IM</string>
+    <string name="route_injection_sc">Inyección SC</string>
+    <string name="route_subcutaneous_implant">Implante subcutáneo</string>
+    <string name="route_nasal">Nasal</string>
+    <string name="route_vaginal">Vaginal</string>
+    <string name="route_rectal">Rectal</string>
+
+    <string name="frequency_daily">Diario</string>
+    <string name="frequency_weekly">Semanal</string>
+    <string name="frequency_biweekly">Quincenal</string>
+    <string name="frequency_monthly">Mensual</string>
+    <string name="frequency_every_x_days">Cada X días</string>
+    <string name="frequency_custom">Personalizado</string>
+
+    <string name="injection_site_gluteus_left">Glúteo izquierdo</string>
+    <string name="injection_site_gluteus_right">Glúteo derecho</string>
+    <string name="injection_site_thigh_left">Muslo izquierdo</string>
+    <string name="injection_site_thigh_right">Muslo derecho</string>
+    <string name="injection_site_abdomen_lower_left">Abdomen inferior izq.</string>
+    <string name="injection_site_abdomen_lower_right">Abdomen inferior der.</string>
+    <string name="injection_site_arm_left">Brazo izquierdo</string>
+    <string name="injection_site_arm_right">Brazo derecho</string>
+
+    <!-- Dose Logging -->
+    <string name="log_dose">Registrar dosis</string>
+    <string name="dose_amount">Cantidad</string>
+    <string name="dose_unit">Unidad</string>
+    <string name="dose_time">Hora de toma</string>
+    <string name="dose_site">Sitio de inyección</string>
+    <string name="dose_pain_level">Nivel de dolor (0-10)</string>
+    <string name="dose_notes">Notas</string>
+    <string name="dose_with_food">¿Con comida?</string>
+    <string name="dose_mood_before">Estado de ánimo antes (1-5)</string>
+    <string name="dose_mood_after">Estado de ánimo después (1-5)</string>
+    <string name="dose_taken">Dosis registrada</string>
+    <string name="dose_skipped">Dosis omitida</string>
+    <string name="dose_partial">Dosis parcial</string>
+
+    <!-- Status -->
+    <string name="status_pending">Pendiente</string>
+    <string name="status_taken">Tomada</string>
+    <string name="status_missed">No tomada</string>
+    <string name="status_skipped">Omitida</string>
+    <string name="status_partial">Parcial</string>
+
+    <!-- Labs -->
+    <string name="labs_title">Análisis de laboratorio</string>
+    <string name="add_lab_result">Añadir resultado</string>
+    <string name="lab_marker">Marcador</string>
+    <string name="lab_value">Valor</string>
+    <string name="lab_unit">Unidad</string>
+    <string name="lab_date">Fecha del análisis</string>
+    <string name="lab_lab_name">Laboratorio</string>
+    <string name="lab_reference_range">Rango de referencia</string>
+    <string name="lab_flag">Indicador</string>
+    <string name="lab_interpretation">Interpretación</string>
+    <string name="lab_notes">Notas</string>
+    <string name="lab_cycle_day">Día del ciclo</string>
+    <string name="lab_time_of_day">Hora de extracción</string>
+    <string name="lab_fasting">En ayunas</string>
+    <string name="lab_source_manual">Manual</string>
+    <string name="lab_source_ocr">OCR (foto)</string>
+    <string name="lab_source_import">Importado</string>
+
+    <string name="flag_normal">Normal</string>
+    <string name="flag_low">Bajo</string>
+    <string name="flag_high">Alto</string>
+    <string name="flag_critical_low">Crítico bajo</string>
+    <string name="flag_critical_high">Crítico alto</string>
+
+    <string name="scan_lab_result">Escanear análisis</string>
+    <string name="ocr_processing">Procesando imagen…</string>
+    <string name="ocr_review_results">Revisar resultados detectados</string>
+    <string name="ocr_edit_result">Editar resultado</string>
+
+    <!-- Adherence -->
+    <string name="adherence_title">Adherencia</string>
+    <string name="adherence_overall">Adherencia general</string>
+    <string name="adherence_on_time">A tiempo</string>
+    <string name="adherence_by_medication">Por medicamento</string>
+    <string name="adherence_by_week">Por semana</string>
+    <string name="adherence_period_week">Semana</string>
+    <string name="adherence_period_month">Mes</string>
+    <string name="adherence_period_quarter">Trimestre</string>
+    <string name="adherence_period_year">Año</string>
+    <string name="adherence_goal">Objetivo: %d%%</string>
+    <string name="adherence_on_track">En buen camino</string>
+    <string name="adherence_needs_improvement">Necesita mejora</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_font_size">Tamaño de fuente</string>
+    <string name="settings_compact_mode">Modo compacto</string>
+
+    <string name="settings_notifications">Notificaciones</string>
+    <string name="settings_notifications_enabled">Activar notificaciones</string>
+    <string name="settings_reminder_timing">Recordar antes de la dosis</string>
+    <string name="settings_quiet_hours">Horario silencioso</string>
+    <string name="settings_quiet_hours_start">Inicio</string>
+    <string name="settings_quiet_hours_end">Fin</string>
+    <string name="settings_critical_override">Alertas críticas rompen silencio</string>
+    <string name="settings_snooze_duration">Duración de posponer</string>
+    <string name="settings_max_snooze">Máx. posposiciones</string>
+
+    <string name="settings_privacy">Privacidad y seguridad</string>
+    <string name="settings_biometric">Bloqueo biométrico</string>
+    <string name="settings_biometric_timeout">Tiempo de espera biométrico</string>
+    <string name="settings_discrete_mode">Modo discreto</string>
+    <string name="settings_discrete_app_name">Nombre discreto</string>
+    <string name="settings_discrete_icon">Icono discreto</string>
+    <string name="settings_lock_on_background">Bloquear al minimizar</string>
+    <string name="settings_encrypt_data">Cifrar datos locales</string>
+
+    <string name="settings_sync">Sincronización</string>
+    <string name="settings_sync_enabled">Sincronización automática</string>
+    <string name="settings_sync_frequency">Frecuencia (horas)</string>
+    <string name="settings_sync_wifi_only">Solo en WiFi</string>
+
+    <string name="settings_labs">Análisis</string>
+    <string name="settings_lab_units">Sistema de unidades</string>
+    <string name="settings_auto_interpret">Interpretar automáticamente</string>
+    <string name="settings_lab_reminder">Recordar análisis cada (días)</string>
+
+    <string name="settings_injection">Inyecciones</string>
+    <string name="settings_enforce_rotation">Forzar rotación de sitios</string>
+    <string name="settings_site_cooldown">Días de enfriamiento</string>
+    <string name="settings_show_pain_tracking">Mostrar seguimiento de dolor</string>
+
+    <string name="settings_export">Exportar datos</string>
+    <string name="settings_export_format">Formato</string>
+    <string name="settings_export_include_photos">Incluir fotos</string>
+    <string name="settings_export_encrypt">Cifrar exportación</string>
+
+    <string name="settings_language">Idioma</string>
+    <string name="settings_region">Región</string>
+    <string name="settings_date_format">Formato de fecha</string>
+    <string name="settings_time_format">Formato de hora</string>
+
+    <string name="settings_advanced">Avanzado</string>
+    <string name="settings_debug_mode">Modo depuración</string>
+    <string name="settings_experimental">Funciones experimentales</string>
+    <string name="settings_log_level">Nivel de log</string>
+
+    <!-- Export -->
+    <string name="export_format_pdf">PDF</string>
+    <string name="export_format_csv">CSV</string>
+    <string name="export_format_json">JSON</string>
+    <string name="export_format_excel">Excel</string>
+
+    <!-- Units -->
+    <string name="unit_system_metric">Métrico (SI)</string>
+    <string name="unit_system_us">US Customary</string>
+    <string name="unit_system_mixed">Mixto</string>
+
+    <!-- Errors -->
+    <string name="error_network">Error de red. Verifica tu conexión.</string>
+    <string name="error_database">Error de base de datos.</string>
+    <string name="error_permission_denied">Permiso denegado.</string>
+    <string name="error_ocr_failed">No se pudo procesar la imagen.</string>
+    <string name="error_sync_failed">Sincronización fallida.</string>
+    <string name="error_validation">Revisa los campos marcados.</string>
+
+    <!-- Accessibility -->
+    <string name="a11y_dose_pending">Dosis pendiente</string>
+    <string name="a11y_dose_taken">Dosis tomada</string>
+    <string name="a11y_dose_overdue">Dosis vencida</string>
+    <string name="a11y_medication_card">Tarjeta de medicamento</string>
+    <string name="a11y_lab_result">Resultado de laboratorio</string>
+    <string name="a11y_adherence_chart">Gráfico de adherencia</string>
+    <string name="a11y_injection_site_body_map">Mapa corporal de sitios de inyección</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome">Bienvenido a TRH Med Tracker</string>
+    <string name="onboarding_permissions">Permisos necesarios</string>
+    <string name="onboarding_first_dose">Registra tu primera dosis</string>
+    <string name="onboarding_done">¡Listo para empezar!</string>
+</resources>

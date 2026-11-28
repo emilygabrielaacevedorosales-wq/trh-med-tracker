@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary - Purple -->
+    <color name="purple_50">#F5F0FF</color>
+    <color name="purple_100">#E8DDFF</color>
+    <color name="purple_200">#D1BBFF</color>
+    <color name="purple_300">#B38FFF</color>
+    <color name="purple_400">#9561FF</color>
+    <color name="purple_500">#7C3AED</color>
+    <color name="purple_600">#6D28D9</color>
+    <color name="purple_700">#5B21B6</color>
+    <color name="purple_800">#4C1D95</color>
+    <color name="purple_900">#3B147A</color>
+    <color name="purple_950">#210A52</color>
+
+    <!-- Secondary - Teal -->
+    <color name="teal_50">#F0FDFA</color>
+    <color name="teal_100">#CCFBF1</color>
+    <color name="teal_200">#99F6E4</color>
+    <color name="teal_300">#5EEAD4</color>
+    <color name="teal_400">#2DD4BF</color>
+    <color name="teal_500">#14B8A6</color>
+    <color name="teal_600">#0D9488</color>
+    <color name="teal_700">#0F766E</color>
+    <color name="teal_800">#115E59</color>
+    <color name="teal_900">#134E4A</color>
+    <color name="teal_950">#042F2E</color>
+
+    <!-- Error - Red -->
+    <color name="red_50">#FEF2F2</color>
+    <color name="red_100">#FEE2E2</color>
+    <color name="red_200">#FECACA</color>
+    <color name="red_300">#FCA5A5</color>
+    <color name="red_400">#F87171</color>
+    <color name="red_500">#EF4444</color>
+    <color name="red_600">#DC2626</color>
+    <color name="red_700">#B91C1C</color>
+    <color name="red_800">#991B1B</color>
+    <color name="red_900">#7F1D1D</color>
+    <color name="red_950">#450A0A</color>
+
+    <!-- Warning - Amber -->
+    <color name="amber_50">#FFFBEB</color>
+    <color name="amber_100">#FEF3C7</color>
+    <color name="amber_200">#FDE68A</color>
+    <color name="amber_300">#FCD34D</color>
+    <color name="amber_400">#FBBF24</color>
+    <color name="amber_500">#F59E0B</color>
+    <color name="amber_600">#D97706</color>
+    <color name="amber_700">#B45309</color>
+    <color name="amber_800">#92400E</color>
+    <color name="amber_900">#78350F</color>
+    <color name="amber_950">#451A03</color>
+
+    <!-- Success - Green -->
+    <color name="green_50">#F0FDF4</color>
+    <color name="green_100">#DCFCE7</color>
+    <color name="green_200">#BBF7D0</color>
+    <color name="green_300">#86EFAC</color>
+    <color name="green_400">#4ADE80</color>
+    <color name="green_500">#22C55E</color>
+    <color name="green_600">#16A34A</color>
+    <color name="green_700">#15803D</color>
+    <color name="green_800">#166534</color>
+    <color name="green_900">#14532D</color>
+    <color name="green_950">#052E16</color>
+
+    <!-- Info - Blue -->
+    <color name="blue_50">#EFF6FF</color>
+    <color name="blue_100">#DBEAFE</color>
+    <color name="blue_200">#BFDBFE</color>
+    <color name="blue_300">#93C5FD</color>
+    <color name="blue_400">#60A5FA</color>
+    <color name="blue_500">#3B82F6</color>
+    <color name="blue_600">#2563EB</color>
+    <color name="blue_700">#1D4ED8</color>
+    <color name="blue_800">#1E40AF</color>
+    <color name="blue_900">#1E3A8A</color>
+    <color name="blue_950">#172554</color>
+
+    <!-- Neutral - Slate -->
+    <color name="slate_50">#F8FAFC</color>
+    <color name="slate_100">#F1F5F9</color>
+    <color name="slate_200">#E2E8F0</color>
+    <color name="slate_300">#CBD5E1</color>
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_500">#64748B</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_800">#1E293B</color>
+    <color name="slate_900">#0F172A</color>
+    <color name="slate_950">#020617</color>
+
+    <!-- Base colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Semantic colors (Light theme) -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant_light">#F5F5F5</color>
+    <color name="on_background_light">#1C1C1E</color>
+    <color name="on_surface_light">#1C1C1E</color>
+    <color name="on_surface_variant_light">#49454F</color>
+    <color name="outline_light">#7A757F</color>
+    <color name="outline_variant_light">#CAC4D0</color>
+
+    <!-- Semantic colors (Dark theme) -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="surface_variant_dark">#2C2C2C</color>
+    <color name="on_background_dark">#E6E6E6</color>
+    <color name="on_surface_dark">#E6E6E6</color>
+    <color name="on_surface_variant_dark">#CAC4D0</color>
+    <color name="outline_dark">#938F99</color>
+    <color name="outline_variant_dark">#4A4458</color>
+
+    <!-- Medication type colors -->
+    <color name="color_estrogen">#E91E63</color>       <!-- Pink -->
+    <color name="color_progesterone">#FF9800</color>   <!-- Amber -->
+    <color name="color_testosterone">#2196F3</color>    <!-- Blue -->
+    <color name="color_anti_androgen">#9C27B0</color>   <!-- Purple -->
+    <color name="color_gnrh">#00BCD4</color>            <!-- Cyan -->
+    <color name="color_other">#607D8B</color>           <!-- Blue Grey -->
+
+    <!-- Dose status colors -->
+    <color name="status_pending">#FF9800</color>
+    <color name="status_taken">#4CAF50</color>
+    <color name="status_missed">#F44336</color>
+    <color name="status_skipped">#9E9E9E</color>
+    <color name="status_partial">#2196F3</color>
+
+    <!-- Lab flag colors -->
+    <color name="lab_normal">#4CAF50</color>
+    <color name="lab_low">#2196F3</color>
+    <color name="lab_high">#FF9800</color>
+    <color name="lab_critical_low">#F44336</color>
+    <color name="lab_critical_high">#B71C1C</color>
+
+    <!-- Chart colors -->
+    <color name="chart_estrogen">#E91E63</color>
+    <color name="chart_progesterone">#FF9800</color>
+    <color name="chart_testosterone">#2196F3</color>
+    <color name="chart_shbg">#9C27B0</color>
+    <color name="chart_lh">#00BCD4</color>
+    <color name="chart_fsh">#4CAF50</color>
+    <color name="chart_reference_min">#757575</color>
+    <color name="chart_reference_max">#757575</color>
+    <color name="chart_optimal_min">#4CAF50</color>
+    <color name="chart_optimal_max">#4CAF50</color>
+
+    <!-- Injection site colors -->
+    <color name="site_gluteus">#E91E63</color>
+    <color name="site_thigh">#2196F3</color>
+    <color name="site_abdomen">#FF9800</color>
+    <color name="site_arm">#4CAF50</color>
+
+    <!-- Notification colors -->
+    <color name="notification_info">#2196F3</color>
+    <color name="notification_warning">#FF9800</color>
+    <color name="notification_critical">#F44336</color>
+</resources>

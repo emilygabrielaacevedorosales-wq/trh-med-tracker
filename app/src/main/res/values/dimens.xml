@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- Component spacing -->
+    <dimen name="component_padding">16dp</dimen>
+    <dimen name="component_padding_sm">12dp</dimen>
+    <dimen name="component_padding_lg">24dp</dimen>
+    <dimen name="component_margin">16dp</dimen>
+    <dimen name="component_margin_sm">8dp</dimen>
+    <dimen name="component_margin_lg">24dp</dimen>
+
+    <!-- Border radius -->
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="radius_full">9999dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_sm">1dp</dimen>
+    <dimen name="elevation_md">2dp</dimen>
+    <dimen name="elevation_lg">4dp</dimen>
+    <dimen name="elevation_xl">8dp</dimen>
+
+    <!-- Icon sizes -->
+    <dimen name="icon_xs">16dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="icon_xxl">64dp</dimen>
+
+    <!-- Avatar sizes -->
+    <dimen name="avatar_xs">24dp</dimen>
+    <dimen name="avatar_sm">32dp</dimen>
+    <dimen name="avatar_md">40dp</dimen>
+    <dimen name="avatar_lg">48dp</dimen>
+    <dimen name="avatar_xl">64dp</dimen>
+
+    <!-- Button heights -->
+    <dimen name="button_height_sm">36dp</dimen>
+    <dimen name="button_height_md">48dp</dimen>
+    <dimen name="button_height_lg">56dp</dimen>
+
+    <!-- Input heights -->
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="input_height_sm">48dp</dimen>
+
+    <!-- List item heights -->
+    <dimen name="list_item_height_sm">56dp</dimen>
+    <dimen name="list_item_height_md">72dp</dimen>
+    <dimen name="list_item_height_lg">96dp</dimen>
+
+    <!-- Chart heights -->
+    <dimen name="chart_height_sm">150dp</dimen>
+    <dimen name="chart_height_md">250dp</dimen>
+    <dimen name="chart_height_lg">350dp</dimen>
+
+    <!-- Bottom navigation -->
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="bottom_nav_icon_size">24dp</dimen>
+
+    <!-- App bar -->
+    <dimen name="app_bar_height">64dp</dimen>
+    <dimen name="app_bar_height_expanded">128dp</dimen>
+
+    <!-- Keylines -->
+    <dimen name="keyline_1">16dp</dimen>
+    <dimen name="keyline_2">72dp</dimen>
+    <dimen name="keyline_3">16dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_size_xs">10sp</dimen>
+    <dimen name="text_size_sm">12sp</dimen>
+    <dimen name="text_size_md">14sp</dimen>
+    <dimen name="text_size_lg">16sp</dimen>
+    <dimen name="text_size_xl">18sp</dimen>
+    <dimen name="text_size_xxl">20sp</dimen>
+    <dimen name="text_size_xxxl">24sp</dimen>
+    <dimen name="text_size_display">32sp</dimen>
+
+    <!-- Divider -->
+    <dimen name="divider_thickness">1dp</dimen>
+    <dimen name="divider_thickness_thick">2dp</dimen>
+
+    <!-- Touch target minimum -->
+    <dimen name="touch_target_min">48dp</dimen>
+</resources>
