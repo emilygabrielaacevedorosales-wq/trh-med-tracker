@@ -106,6 +106,10 @@ dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.02.00")
     implementation(composeBom)
 
+    // Force kotlinx-serialization version (retrofit converter brings 1.6.3)
+    val serializationVersion = "1.9.20"
+    implementation(platform("org.jetbrains.kotlinx:kotlinx-serialization-bom:$serializationVersion"))
+
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
@@ -155,7 +159,6 @@ dependencies {
 
     // Kotlinx Serialization (aligned with plugin 1.9.20)
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.20")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-protobuf:1.9.20")
 
     // Coroutines & Flow
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")

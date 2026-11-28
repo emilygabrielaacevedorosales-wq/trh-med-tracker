@@ -19,4 +19,14 @@ allprojects {
             )
         }
     }
+
+    // Force kotlinx-serialization version across all dependencies
+    configurations.all {
+        resolutionStrategy {
+            force("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.20")
+            force("org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.20")
+            force("org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.20")
+            force("org.jetbrains.kotlinx:kotlinx-serialization-bom:1.9.20")
+        }
+    }
 }
