@@ -2,7 +2,7 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("com.google.dagger.hilt.android") version "2.51"
-    id("kotlinx-serialization") version "1.9.24"
+    id("kotlinx-serialization") version "1.9.20"
     id("kotlin-kapt")
 }
 
