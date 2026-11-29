@@ -1,9 +1,9 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("com.google.dagger.hilt.android") version "2.51"
-    id("kotlinx-serialization") version "1.9.20"
-    id("kotlin-kapt")
+    id("com.google.dagger.hilt.android") version "2.51.1"
+    id("com.google.devtools.ksp") version "1.9.24-1.0.20"
+    id("kotlinx-serialization") version "1.9.24"
 }
 
 android {
@@ -30,7 +30,6 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            // signingConfig = signingConfigs.getByName("release") // Enable when keystore env vars are set
         }
         debug {
             isMinifyEnabled = false
@@ -41,7 +40,6 @@ android {
     }
 
     signingConfigs {
-        // Release signing config - only create if keystore env vars are set
         val keystorePath = System.getenv("KEYSTORE_PATH")
         val keystorePassword = System.getenv("KEYSTORE_PASSWORD")
         val keyAliasEnv = System.getenv("KEY_ALIAS")
@@ -106,7 +104,6 @@ dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.02.00")
     implementation(composeBom)
 
-    // Force kotlinx-serialization version (retrofit converter brings 1.6.3)
     val serializationVersion = "1.6.3"
     implementation(platform("org.jetbrains.kotlinx:kotlinx-serialization-bom:$serializationVersion"))
 
@@ -126,25 +123,25 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
 
-    // Material Components (for View-based Material3 theme)
+    // Material Components
     implementation("com.google.android.material:material:1.12.0")
 
-    // Room Database
+    // Room Database - KSP
     implementation("androidx.room:room-runtime:2.6.1")
     implementation("androidx.room:room-ktx:2.6.1")
-    kapt("androidx.room:room-compiler:2.6.1")
+    ksp("androidx.room:room-compiler:2.6.1")
 
-    // Hilt Dependency Injection
-    implementation("com.google.dagger:hilt-android:2.51")
-    kapt("com.google.dagger:hilt-compiler:2.51")
+    // Hilt Dependency Injection - KSP
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    ksp("com.google.dagger:hilt-android-compiler:2.51.1")
     implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
     implementation("androidx.hilt:hilt-work:1.1.0")
-    kapt("androidx.hilt:hilt-compiler:1.1.0")
+    ksp("androidx.hilt:hilt-compiler:1.1.0")
 
     // WorkManager
     implementation("androidx.work:work-runtime-ktx:2.9.0")
 
-    // DataStore (Preferences)
+    // DataStore
     implementation("androidx.datastore:datastore-preferences:1.1.1")
     implementation("androidx.datastore:datastore-core:1.1.1")
 
@@ -157,19 +154,18 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
-    // Kotlinx Serialization (aligned with plugin 1.6.3 for Kotlin 1.9.20)
+    // Kotlinx Serialization
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
 
     // Coroutines & Flow
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
 
-    // Charts - MPAndroidChart for Compose
+    // Charts
     implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
-    // Expandable layout - using a different library since aakira is not on JitPack
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
 
-    // ML Kit Text Recognition (using wrapper 16.0.0 which brings in play-services-mlkit-text-recognition:19.0.0)
+    // ML Kit Text Recognition
     implementation("com.google.mlkit:text-recognition:16.0.0")
     implementation("com.google.mlkit:common:18.8.0")
 
@@ -199,13 +195,6 @@ dependencies {
     androidTestImplementation("androidx.compose.ui:ui-test-manifest:1.6.7")
     debugImplementation("androidx.compose.ui:ui-tooling:1.6.7")
     debugImplementation("androidx.compose.ui:ui-tooling-preview:1.6.7")
-}
-
-kapt {
-    correctErrorTypes = true
-    javacOptions {
-        option("-Xlint:unchecked")
-    }
 }
 
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile> {
