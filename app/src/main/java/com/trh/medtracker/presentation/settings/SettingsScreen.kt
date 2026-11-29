@@ -217,7 +217,7 @@ fun SettingsContent(
                         androidx.compose.material3.SegmentedButton(
                             selected = { settings.theme == it },
                             onClick = onThemeChange,
-                            single = { AppTheme.SYSTEM, AppTheme.LIGHT, AppTheme.DARK }
+                            single = setOf(AppTheme.SYSTEM, AppTheme.LIGHT, AppTheme.DARK)
                         ) { theme ->
                             androidx.compose.material3.SegmentedButtonDefaults.Icon(
                                 icon = { Icon(theme.icon, contentDescription = null) },
